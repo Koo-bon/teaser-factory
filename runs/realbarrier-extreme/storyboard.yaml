@@ -1,0 +1,33 @@
+# 리얼베리어 익스트림 크림 — 15초 세로 숏폼 티저 (5컷)
+# 드라마투르기: 도발(훅) → 붕괴(문제) → 기준 제시(제품) → 회복(베네핏) → 각인(CTA)
+cuts:
+  - id: 1
+    beat: "훅"
+    description: "화장대 위 수많은 크림들 사이, 카메라가 하나를 향해 파고든다. 도발적 질문."
+    caption: "크림은 많죠. 기준이 없을 뿐."
+    duration_sec: 3
+    camera: "Crash Zoom In (폴백: push_in)"
+  - id: 2
+    beat: "문제"
+    description: "건조하게 갈라진 피부 텍스처가 옆으로 흐른다. 붕괴의 리듬 3연타."
+    caption: "당기고, 붉어지고, 무너지고."
+    duration_sec: 3
+    camera: "Side Tracking (폴백: pan_right)"
+  - id: 3
+    beat: "제품 공개 ★매료 절정"
+    description: "어둠 속 화이트 단상 위 익스트림 크림 단독. 묵직하게 전진. 컨셉 한 줄."
+    caption: "피부장벽의 기준."
+    duration_sec: 3
+    camera: "Slow Dolly In (폴백: zoom_in)"
+  - id: 4
+    beat: "베네핏"
+    description: "크림 텍스처가 라멜라 층처럼 겹겹이 쌓여 올라간다. 회복의 상승감."
+    caption: "장벽은, 다시 쌓을 수 있으니까."
+    duration_sec: 3
+    camera: "Pedestal/Tilt Up (폴백: tilt_up)"
+  - id: 5
+    beat: "CTA"
+    description: "제품이 뒤로 물러나며 브랜드 공간 전체가 드러난다. 여운."
+    caption: "리얼베리어 익스트림 크림"
+    duration_sec: 3
+    camera: "Crane Up / Pull Back (폴백: zoom_out)"

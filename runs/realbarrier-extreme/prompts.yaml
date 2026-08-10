@@ -1,0 +1,53 @@
+cuts:
+- id: 1
+  keyframe: 'Luxury vanity table crowded with generic white skincare jars, moody low-key
+    lighting, one jar out of focus in center distance, cinematic beauty commercial,
+    vertical 9:16 | no text, no letters, no typography, no captions, leave clean copy
+    space for later overlay | product lock: match reference images exactly (provided
+    product reference)'
+  motion: 'crash zoom in. Movement: snap the lens rapidly toward the main subject
+    | no text, no letters, no typography, no captions, leave clean copy space for
+    later overlay | product lock: match reference images exactly (provided product
+    reference)'
+  constraints_applied: true
+- id: 2
+  keyframe: 'Extreme macro of dry cracked skin texture transitioning across frame,
+    desaturated cool tone, shallow depth of field, clinical yet cinematic, vertical
+    9:16 | no text, no letters, no typography, no captions, leave clean copy space
+    for later overlay | product lock: match reference images exactly (provided product
+    reference)'
+  motion: 'side tracking shot. Movement: move parallel beside the subject along the
+    texture | no text, no letters, no typography, no captions, leave clean copy space
+    for later overlay | product lock: match reference images exactly (provided product
+    reference)'
+  constraints_applied: true
+- id: 3
+  keyframe: 'Real Barrier Extreme Cream jar alone on white circular podium, dramatic
+    spotlight from above, deep navy-black background, premium cosmetic hero shot,
+    silver lid catching light, vertical 9:16 | no text, no letters, no typography,
+    no captions, leave clean copy space for later overlay | product lock: match reference
+    images exactly (provided product reference)'
+  motion: 'dolly in. Movement: move the camera physically forward in a straight line
+    | no text, no letters, no typography, no captions, leave clean copy space for
+    later overlay | product lock: match reference images exactly (provided product
+    reference)'
+  constraints_applied: true
+- id: 4
+  keyframe: 'Cream texture forming layered lamellar waves stacking upward like a wall
+    being built, soft blue-white palette, macro beauty texture shot, vertical 9:16
+    | no text, no letters, no typography, no captions, leave clean copy space for
+    later overlay | product lock: match reference images exactly (provided product
+    reference)'
+  motion: 'pedestal up. Movement: move the entire camera vertically upward | no text,
+    no letters, no typography, no captions, leave clean copy space for later overlay
+    | product lock: match reference images exactly (provided product reference)'
+  constraints_applied: true
+- id: 5
+  keyframe: 'Product on podium seen from slightly above as space expands around it,
+    brand-blue accent light rim, negative space for logo, vertical 9:16 | no text,
+    no letters, no typography, no captions, leave clean copy space for later overlay
+    | product lock: match reference images exactly (provided product reference)'
+  motion: 'crane up. Movement: travel smoothly upward through open space | no text,
+    no letters, no typography, no captions, leave clean copy space for later overlay
+    | product lock: match reference images exactly (provided product reference)'
+  constraints_applied: true

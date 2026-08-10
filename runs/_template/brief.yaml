@@ -1,0 +1,6 @@
+product: ""          # 제품명 (예: 넘어짐감지 센서)
+one_liner: ""        # 제품 한 줄 설명
+target: ""           # 핵심 타겟
+concept: ""          # 원하는 느낌/무드 (예: 안심되는, 프리미엄)
+length_sec: 20       # 티저 길이(초). 기본 15~30
+refs: []             # new_run이 refs/의 파일명으로 채움
